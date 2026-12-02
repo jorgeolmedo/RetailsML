@@ -1,0 +1,8 @@
+﻿data/*.csv
+data/*.xls
+data/*.xlsx
+*.pbix~
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
