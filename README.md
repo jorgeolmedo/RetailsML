@@ -6,7 +6,7 @@
 
 
 
-This project analyzes retail sales performance to identify trends, profitability drivers, customer behavior, and actionable business insights.  
+This project analyzes retail sales performance to identify trends, profitability drivers, customer behavior, and actionable business insights.
 
 It focuses on revenue aggregation, trend recognition, and \*\*customer cohort analysis\*\*.
 
@@ -110,7 +110,7 @@ We analyzed customer retention by grouping customers according to the month of t
 
 
 
-!\[Customer Cohort Retention Heatmap](images/cohort\_retention\_heatmap.png)
+!\[Customer Cohort Retention Heatmap](https://raw.githubusercontent.com/jorgeolmedo/RetailsML/main/images/cohort\_retention\_heatmap.png)
 
 
 
@@ -169,6 +169,4 @@ We analyzed customer retention by grouping customers according to the month of t
 
 
 \## Repository Structure
-
-
 
