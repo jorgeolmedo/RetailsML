@@ -6,9 +6,9 @@
 
 
 
-This project analyzes retail sales performance to identify trends, profitability drivers, and actionable business insights.  
+This project analyzes retail sales performance to identify trends, profitability drivers, customer behavior, and actionable business insights.  
 
-It focuses on revenue aggregation, trend recognition, and category/sub-category performance.
+It focuses on revenue aggregation, trend recognition, and \*\*customer cohort analysis\*\*.
 
 
 
@@ -28,6 +28,8 @@ It focuses on revenue aggregation, trend recognition, and category/sub-category 
 
 \- Detect trends over time (2023–2026)
 
+\- Perform \*\*Customer Cohort Analysis\*\* to measure retention
+
 \- Provide clear business recommendations
 
 
@@ -40,7 +42,7 @@ It focuses on revenue aggregation, trend recognition, and category/sub-category 
 
 
 
-\- \*\*Source\*\*: Tableau Sample Superstore (updated version)
+\- \*\*Source\*\*: Tableau Sample Superstore
 
 \- \*\*Period\*\*: January 2023 – December 2026
 
@@ -62,7 +64,7 @@ It focuses on revenue aggregation, trend recognition, and category/sub-category 
 
 
 
-\*\*Overall Performance\*\*
+\### Overall Performance
 
 \- Total Sales: \*\*$2,326,534\*\*
 
@@ -72,7 +74,7 @@ It focuses on revenue aggregation, trend recognition, and category/sub-category 
 
 
 
-\*\*Category Performance\*\*
+\### Category Performance
 
 | Category          | Sales       | Profit     | Margin  |
 
@@ -88,27 +90,59 @@ It focuses on revenue aggregation, trend recognition, and category/sub-category 
 
 \*\*Main Findings\*\*
 
-\- \*\*Technology\*\* is the strongest category (highest sales + healthy margin).
+\- Technology is the strongest category (highest sales + healthy margin).
 
-\- \*\*Office Supplies\*\* also performs very well.
+\- Furniture generates high volume but extremely low profitability (especially Tables).
 
-\- \*\*Furniture\*\* generates high volume but extremely low profitability.
-
-\- \*\*Tables\*\* is the biggest loss-making sub-category (-$17,753).
-
-\- Higher discounts are strongly associated with lower profits, especially in Furniture.
+\- Higher discounts are strongly associated with lower profits.
 
 
 
-\*\*Business Recommendations\*\*
+\---
 
-\- Protect and grow Technology and Office Supplies.
 
-\- Review pricing and discount strategy for Tables and Bookcases.
 
-\- Implement stricter discount controls.
+\## Customer Cohort Analysis
 
-\- Focus marketing efforts on high-margin products (Copiers, Paper, Accessories, Phones).
+
+
+We analyzed customer retention by grouping customers according to the month of their first purchase.
+
+
+
+!\[Customer Cohort Retention Heatmap](images/cohort\_retention\_heatmap.png)
+
+
+
+\### Cohort Insights
+
+\- Retention drops sharply after the first purchase for most cohorts.
+
+\- Long-term retention (after 12 months) is generally below 25%.
+
+\- Recent cohorts show higher percentages mainly due to smaller sample sizes.
+
+\- \*\*Opportunity\*\*: Improve the post-purchase experience in the first 60–90 days to increase repeat purchase rate.
+
+
+
+\---
+
+
+
+\## Business Recommendations
+
+
+
+1\. Protect and grow \*\*Technology\*\* and \*\*Office Supplies\*\*.
+
+2\. Review pricing and discount strategy for \*\*Tables\*\* and \*\*Bookcases\*\*.
+
+3\. Implement stricter discount controls.
+
+4\. Launch retention campaigns targeting customers in the first 60–90 days after their first purchase.
+
+5\. Focus marketing efforts on high-margin products (Copiers, Paper, Accessories, Phones).
 
 
 
@@ -120,13 +154,13 @@ It focuses on revenue aggregation, trend recognition, and category/sub-category 
 
 
 
-\- \*\*Python\*\* (Pandas, NumPy, Matplotlib, Seaborn)
+\- Python (Pandas, NumPy, Matplotlib, Seaborn)
 
-\- \*\*Jupyter Notebook\*\*
+\- Jupyter Notebook / Google Colab
 
-\- \*\*Git \& GitHub\*\*
+\- Git \& GitHub
 
-\- Future: Tableau Public (dashboard)
+\- Future: Tableau Public dashboard
 
 
 
