@@ -110,7 +110,9 @@ We analyzed customer retention by grouping customers according to the month of t
 
 
 
-!\[Customer Cohort Retention Heatmap](https://raw.githubusercontent.com/jorgeolmedo/RetailsML/main/images/cohort\_retention\_heatmap.png)
+!\[Customer Cohort Retention Heatmap]
+
+(https://raw.githubusercontent.com/jorgeolmedo/RetailsML/main/images/cohort\_retention\_heatmap.png)
 
 
 
