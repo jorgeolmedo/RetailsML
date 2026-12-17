@@ -102,6 +102,32 @@ We analyzed customer retention by grouping customers according to the month of t
 
 ---
 
+## Customer RFM Segmentation
+
+To translate retention patterns into targeted marketing actions, we performed an **RFM (Recency, Frequency, Monetary)** analysis scoring each customer from 1 to 5 across all three dimensions.
+
+![RFM Segments: Revenue vs Profit](images/rfm_segments_revenue_profit.png)
+
+![RFM Segment Analysis](images/rfm_segment_analysis.png)
+
+### RFM Insights
+- **Champions & Loyal Customers** drive the majority of revenue and profit; they order frequently, recently, and with high margins.
+- **At Risk (High Value)** customers have historically spent heavily but haven't purchased recently—re-engaging them is the highest-ROI retention move.
+- **Hibernating / Lost** customers have low frequency and monetary scores, and represent minimal revenue upside without heavy discounting.
+- **New / Promising** customers show recent activity; converting them into repeat buyers within the first 60–90 days directly addresses the sharp cohort drop-off.
+- High-value segments also exhibit healthier profit margins, whereas discount-heavy low-margin orders cluster in lower-frequency segments.
+
+### Segment-Specific Recommendations
+| Segment | Strategy |
+|---|---|
+| **Champions** | VIP loyalty perks, early access to new products, referral incentives |
+| **Loyal Customers** | Cross-sell high-margin sub-categories (Copiers, Paper, Accessories, Phones) |
+| **At Risk (High Value)** | Personalized win-back offers within 30 days; avoid blanket discounts |
+| **New / Promising** | 60–90 day onboarding and second-purchase incentive campaign |
+| **Hibernating / Lost** | Low-cost reactivation emails only; do not allocate heavy discount budget |
+
+---
+
 ## Business Recommendations
 
 1. Protect and grow **Technology** and **Office Supplies**.
