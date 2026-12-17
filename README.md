@@ -3,7 +3,7 @@
 **End-to-end sales analysis project using the Superstore dataset**
 
 This project analyzes retail sales performance to identify trends, profitability drivers, customer behavior, and actionable business insights.  
-It focuses on revenue aggregation, trend recognition, and **customer cohort analysis**.
+It focuses on revenue aggregation, trend recognition, discount impact, and **customer cohort analysis**.
 
 ---
 
@@ -37,16 +37,54 @@ It focuses on revenue aggregation, trend recognition, and **customer cohort anal
 - Profit Margin: **12.56%**
 
 ### Category Performance
-| Category          | Sales       | Profit     | Margin  |
-|-------------------|-------------|------------|---------|
-| Technology        | $839,893    | $146,543   | 17.45%  |
-| Office Supplies   | $731,893    | $126,023   | 17.22%  |
-| Furniture         | $754,748    | $19,730    | 2.61%   |
+| Category | Sales | Profit | Margin |
+|---|---|---|---|
+| Technology | $839,893 | $146,543 | 17.45% |
+| Office Supplies | $731,893 | $126,023 | 17.22% |
+| Furniture | $754,748 | $19,730 | 2.61% |
+
+![Sales vs Profit by Category](images/sales_vs_profit_category.png)
 
 **Main Findings**
-- Technology is the strongest category (highest sales + healthy margin).
-- Furniture generates high volume but extremely low profitability (especially Tables).
-- Higher discounts are strongly associated with lower profits.
+- **Technology** is the strongest category, combining the highest sales ($839,893) with a healthy 17.45% margin.
+- **Office Supplies** delivers nearly the same margin (17.22%) on slightly lower revenue, making it highly efficient.
+- **Furniture** generates high volume ($754,748) but has an extremely thin 2.61% margin ($19,730 profit)—driven largely by losses in Tables and Bookcases.
+- Higher discounts are strongly associated with negative or near-zero profits.
+
+---
+
+## Discount Impact on Profitability
+
+![Discount vs Profit by Category](images/discount_vs_profit.png)
+
+### Discount Insights
+- At **0% discount**, most transactions are profitable across all categories.
+- As discounts increase beyond **20–30%**, profit drops sharply toward zero and turns negative.
+- High discounts (50–80%) consistently produce losses, especially in **Furniture** and **Technology** large-ticket items.
+- **Action**: Cap discounts at levels that preserve positive unit margins instead of using blanket percentage discounts.
+
+---
+
+## Sub-Category Profitability
+
+![Total Profit by Sub-Category](images/profit_by_subcategory.png)
+
+### Sub-Category Insights
+- Top profit drivers: **Copiers**, **Phones**, **Accessories**, and **Paper**.
+- **Tables** and **Bookcases** are the biggest loss-makers, dragging down the entire Furniture category.
+- **Action**: Re-evaluate pricing and discount policies for Tables and Bookcases, and prioritize marketing on high-margin sub-categories.
+
+---
+
+## Monthly Sales & Profit Trend (2023–2026)
+
+![Monthly Sales & Profit Trend](images/monthly_sales_profit_trend.png)
+
+### Trend Insights
+- Sales and profit show clear **seasonality**, with peaks typically occurring in Q4 (holiday/end-of-year periods) and dips in Q1.
+- Profit volatility is higher than sales volatility—certain high-sales months have disproportionately lower profit due to discounting.
+- Overall revenue trends upward from 2023 to 2026, with a notable spike in late 2026.
+- **Action**: Align inventory and staffing with Q4 peaks and protect margins during high-volume promotional periods.
 
 ---
 
@@ -68,9 +106,10 @@ We analyzed customer retention by grouping customers according to the month of t
 
 1. Protect and grow **Technology** and **Office Supplies**.
 2. Review pricing and discount strategy for **Tables** and **Bookcases**.
-3. Implement stricter discount controls.
+3. Implement stricter discount controls (avoid discounts >20–30% without approval).
 4. Launch retention campaigns targeting customers in the first 60–90 days after their first purchase.
 5. Focus marketing efforts on high-margin products (Copiers, Paper, Accessories, Phones).
+6. Plan inventory and promotions around Q4 seasonal peaks while monitoring profit margins monthly.
 
 ---
 
