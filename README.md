@@ -128,6 +128,54 @@ To translate retention patterns into targeted marketing actions, we performed an
 
 ---
 
+## Customer Churn Prediction (90-Day Horizon)
+
+To turn retention insights into proactive action, we built a supervised model to predict whether a customer will churn (no purchase within 90 days after a snapshot cutoff).
+
+### Setup
+- **Snapshot cutoff:** `2026-09-30` (leaves 90 days of post-cutoff data to define the label)
+- **Features (pre-cutoff only to avoid leakage):** `recency`, `tenure_days`, `frequency`, `monetary`, `profit`, `avg_order_value`, `avg_discount`, `total_quantity`, `n_categories`, `n_subcategories`, `profit_margin`, `orders_per_month`
+- **Target:** `Churn = 1` if the customer has no purchase in the following 90 days, else `0`
+- **Models:** Logistic Regression (baseline) and Random Forest (`class_weight='balanced'`)
+
+![ROC Curve — 90-Day Churn Model](images/churn_roc.png)
+
+### Model Performance & Honest Limitations
+- **ROC-AUC:** ~0.56 for both Logistic Regression and Random Forest.
+- The low AUC indicates that **90-day purchase behavior is largely noisy / near-random** when using customer-level aggregate features from a single snapshot. Purchase cycles in the Superstore dataset vary heavily by customer.
+- Class weighting was applied to handle imbalance, which shifts recall toward at-risk customers even when overall discrimination is modest.
+
+![Churn Drivers — Feature Importance](images/churn_feature_importance.png)
+
+### Feature Importance & SHAP Insights
+- **Top drivers:** `orders_per_month`, `monetary`, `profit`, `profit_margin`, and `total_quantity`.
+- **SHAP summary:** High `total_quantity` and high `monetary` push predictions toward lower churn risk (blue dots on the negative/left side), while high `orders_per_month` and high `avg_discount` correlate with higher churn risk for certain cohorts.
+- High-discount customers show mixed risk—discounting alone does not guarantee loyalty.
+
+![SHAP Summary — Churn Risk Drivers](images/churn_shap_summary.png)
+
+### Risk Tiers & Actionable Output
+Customers were scored and assigned to risk tiers based on predicted churn probability (`<0.4` Low, `0.4–0.7` Medium, `>0.7` High):
+
+![Customers by Churn Risk Tier](images/churn_risk_tiers.png)
+
+- **Low Risk:** 195 customers
+- **Medium Risk:** 594 customers
+- **High Risk:** 12 customers
+
+The high-risk list is exported to `outputs/high_risk_customers.csv` and can be used for:
+- 90-day win-back campaigns
+- Personalized re-engagement offers for medium/high-risk cohorts
+- Combining with RFM segments (e.g., "At Risk (High Value)") for prioritized outreach
+
+### Next Model Iteration (Future Work)
+To improve predictive power beyond AUC 0.56:
+- Use **order-level / sequence features** (days between purchases, category transitions, recency trends) instead of flat aggregates
+- Try **survival analysis (Cox / Kaplan-Meier)** or **time-to-next-purchase regression** rather than binary 90-day classification
+- Expand the dataset or use rolling snapshots so the model sees multiple behavior windows per customer
+
+---
+
 ## Business Recommendations
 
 1. Protect and grow **Technology** and **Office Supplies**.
