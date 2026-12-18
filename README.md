@@ -2,8 +2,7 @@
 
 **End-to-end sales analysis project using the Superstore dataset**
 
-This project analyzes retail sales performance to identify trends, profitability drivers, customer behavior, and actionable business insights.  
-It focuses on revenue aggregation, trend recognition, discount impact, and **customer cohort analysis**.
+This project analyzes retail sales performance to identify trends, profitability drivers, customer behavior, and actionable business insights. It covers revenue aggregation, discount impact, cohort retention, RFM segmentation, and **predictive churn modeling**.
 
 ---
 
@@ -14,6 +13,8 @@ It focuses on revenue aggregation, trend recognition, discount impact, and **cus
 - Understand the impact of discounts on profitability
 - Detect trends over time (2023–2026)
 - Perform **Customer Cohort Analysis** to measure retention
+- Segment customers using **RFM (Recency, Frequency, Monetary)** analysis
+- Build a **90-day customer churn prediction model** and identify high-risk customers
 - Provide clear business recommendations
 
 ---
@@ -179,11 +180,13 @@ To improve predictive power beyond AUC 0.56:
 ## Business Recommendations
 
 1. Protect and grow **Technology** and **Office Supplies**.
-2. Review pricing and discount strategy for **Tables** and **Bookcases**.
-3. Implement stricter discount controls (avoid discounts >20–30% without approval).
-4. Launch retention campaigns targeting customers in the first 60–90 days after their first purchase.
-5. Focus marketing efforts on high-margin products (Copiers, Paper, Accessories, Phones).
-6. Plan inventory and promotions around Q4 seasonal peaks while monitoring profit margins monthly.
+2. Review pricing and discount strategy for **Tables** and **Bookcases**, and cap discounts above 20–30% without approval.
+3. Implement stricter discount controls—high discounts consistently produce negative margins, especially in Furniture.
+4. Launch retention campaigns targeting customers in the first 60–90 days after their first purchase to reduce cohort drop-off.
+5. Prioritize high-margin products (**Copiers, Paper, Accessories, Phones**) in marketing campaigns.
+6. Use **RFM segmentation** to tailor outreach: VIP perks and cross-sell for **Champions/Loyal**, and win-back offers for **At Risk (High Value)**.
+7. Trigger proactive **90-day churn-risk alerts** for medium/high-risk customers before they lapse, rather than relying only on blanket discounting.
+8. Plan inventory and promotions around **Q4 seasonal peaks** while monitoring monthly profit margin to avoid unprofitable high-sales months.
 
 ---
 
